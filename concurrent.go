@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 )
 
 // ConcurrencyLimiter provides token-based concurrency limiting.

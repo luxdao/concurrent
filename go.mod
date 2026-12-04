@@ -1,9 +1,9 @@
-module github.com/luxfi/concurrent
+module lux.network/concurrent
 
 go 1.27.1
 
 require (
-	github.com/luxfi/metric v1.8.1
+	lux.network/metric v1.11.4
 	github.com/stretchr/testify v1.11.1
 )
 
@@ -14,10 +14,10 @@ require (
 	github.com/gorilla/rpc v1.2.1 // indirect
 	github.com/grandcat/zeroconf v1.0.0 // indirect
 	github.com/kr/text v0.2.0 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/crypto v1.20.2 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
-	github.com/luxfi/zap v1.2.6 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/crypto v1.20.14 // indirect
+	lux.network/mdns v0.2.2 // indirect
+	lux.network/zap v1.2.12 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	golang.org/x/crypto v0.52.0 // indirect

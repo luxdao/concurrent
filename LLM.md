@@ -1,7 +1,7 @@
 # Hanzo Concurrent
 
 ## Overview
-Go module: github.com/luxfi/concurrent
+Go module: lux.network/concurrent
 
 ## Tech Stack
 - **Language**: Go
